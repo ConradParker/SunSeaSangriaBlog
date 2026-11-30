@@ -1,7 +1,10 @@
 ---
-title: A Saturday at Bowling Calpe – and why midweek is the sweet spot
-date: 2026-11-30T06:59:00.000+01:00
+title: "Bowling Calpe Review: Lanes, Food & Prices | Sun Sea Sangria"
+date: 2026-11-30T07:16:00.000+01:00
 draft: false
+description: I tried the new Bowling Calpe on a Saturday – 12 lanes,
+  American-style restaurant, parking and VR next door. Weekend prices are steep;
+  midweek before 4pm is much better value.
 series: sun-sea-lifestyle
 image: /images/1-1-.png
 comments: true
