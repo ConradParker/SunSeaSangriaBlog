@@ -26,3 +26,27 @@ Joanne xx
 Sun Sea Sangria ☀️🍷
 
 *(Prices as published at opening – always worth confirming on the day. Location: next to Another World and the bus station, Avenida de la Generalitat Valenciana, Calpe.)*
+
+
+
+
+
+**I’m Joanne from Sun Sea Sangria** — the Terrace Crew’s notes from the Costa Blanca North.
+
+Real life from Alicante up to Dénia: local spots, practical bits, terrace weather, and the odd glass of sangria. No brochure.
+
+**Enjoyed this post?**
+
+* 📩 **Subscribe free:** Get the next round-up sent straight to your inbox here.
+* 💬 **Support the blog:** Please **like or comment** below — it helps more people find us!
+
+**While you’re here:**
+
+* 🌴 **Free Guides from the Terrace:** Grab your expat resources at sunseasangria.com/free-expat-resources.
+* 🐾 **Snoopy’s Book:** Check out *Paws & Mischief* on Amazon UK or Amazon.com (Chapter 1 is still free on the site!).
+
+See you next time. The terrace is open if you need it.
+
+**Joanne xx**
+
+*Sun Sea Sangria*
