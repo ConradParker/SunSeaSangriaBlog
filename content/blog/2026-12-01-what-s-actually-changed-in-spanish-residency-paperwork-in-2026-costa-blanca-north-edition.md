@@ -34,7 +34,7 @@ Earlier this year, the government ran an extraordinary regularisation programme 
 
 The process for getting your TIE (the plastic residence card) hasn’t changed much, and the practical reality on the Costa Blanca North remains the same. *Cita previa* appointments at the local police stations are still competitive, and processing times in Alicante province continue to test everyone's patience. If you’re waiting on yours, you’re not doing anything wrong; it’s just the current pace of things.
 
-
+**TIE appointment guide** Link: [sunseasangria.com/blog/2026-11-18-how-to-book-your-tie-fingerprint-appointment-in-spain-2026-the-costa-blanca-north-survival-guide](https://sunseasangria.com/blog/2026-11-18-how-to-book-your-tie-fingerprint-appointment-in-spain-2026-the-costa-blanca-north-survival-guide/)
 
 {{< image-caption src="/images/image_89b1b00c.jpg" >}}Download free The TIE Guide - Sun Sea Sangria{{< /image-caption >}}
 
@@ -52,6 +52,8 @@ For most British and other non-EU residents already settled on the Costa Blanca 
 
 With the investment visa gone, you’ll be looking at standard routes like the Non-Lucrative Visa (if you're retiring or living on passive income without working), the Digital Nomad Visa (for remote workers), or standard work and family permits. Nothing has become instant—start earlier than you think you need to, get your translations and apostilles lined up in advance, and expect Spanish timing. 
 
+Link: [sunseasangria.com/blog/2026-04-24-digital-nomad-life-making-2-849-work-in-alicante-2026-edition](https://sunseasangria.com/blog/2026-04-24-digital-nomad-life-making-2-849-work-in-alicante-2026-edition/)
+
 **Quick next-step checklist**
 
 * **Renewing a TIE?** Start hunting for your *cita previa* as soon as your renewal window opens—don’t leave it to the last minute.
@@ -67,11 +69,17 @@ Joanne x
 
 *Red Tape & Tears*
 
-{{< image-caption src="/images/red-tape-tears.jpg" >}}Red Tape & Tears - Sun Sea Sangria {{< /image-caption >}}
+**Helpful Links:**
 
+**Free Expat Starter Pack/resources page:** [sunseasangria.com/free-expat-resources](https://sunseasangria.com/free-expat-resources/)
 
+**(NIE, TIE, SIP and more)**, grab the free Expat Starter Pack here: [sunseasangria.com/free-expat-resources](https://sunseasangria.com/free-expat-resources/).”
 
-**’m Joanne from Sun Sea Sangria** — the Terrace Crew’s notes from the Costa Blanca North.
+**Cl@ve / digital certificate post:**  [sunseasangria.com/blog/2026-02-18-certificado-or-cl-ve-the-expats-shortcut-to-more-sangria-time](https://sunseasangria.com/blog/2026-02-18-certificado-or-cl-ve-the-expats-shortcut-to-more-sangria-time)
+
+{{< image-caption src="/images/red-tape-tears.jpg" >}}Red Tape & Tears - Sun Sea Sangria{{< /image-caption >}}
+
+**I’m Joanne from Sun Sea Sangria** — the Terrace Crew’s notes from the Costa Blanca North.
 
 Real life from Alicante up to Dénia: local spots, practical bits, terrace weather, and the odd glass of sangria. No brochure.
 
