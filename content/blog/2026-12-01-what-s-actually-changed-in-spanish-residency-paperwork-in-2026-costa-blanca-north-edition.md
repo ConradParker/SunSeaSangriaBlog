@@ -71,13 +71,11 @@ Joanne x
 
 **Helpful Links:**
 
-**Free Expat Starter Pack/resources page** Link: [sunseasangria.com/free-expat-resources](https://sunseasangria.com/free-expat-resources/)
+**Free Expat Starter Pack/resources page:** [sunseasangria.com/free-expat-resources](https://sunseasangria.com/free-expat-resources/)
 
 **(NIE, TIE, SIP and more)**, grab the free Expat Starter Pack here: [sunseasangria.com/free-expat-resources](https://sunseasangria.com/free-expat-resources/).”
 
-**Cl@ve / digital certificate post** Link: [sunseasangria.com/blog/2026-02-18-certificado-or-cl-ve-the-expats-shortcut-to-more-sangria-time](https://sunseasangria.com/blog/2026-02-18-certificado-or-cl-ve-the-expats-shortcut-to-more-sangria-time)
-
-
+**Cl@ve / digital certificate post:**  [sunseasangria.com/blog/2026-02-18-certificado-or-cl-ve-the-expats-shortcut-to-more-sangria-time](https://sunseasangria.com/blog/2026-02-18-certificado-or-cl-ve-the-expats-shortcut-to-more-sangria-time)
 
 {{< image-caption src="/images/red-tape-tears.jpg" >}}Red Tape & Tears - Sun Sea Sangria{{< /image-caption >}}
 
