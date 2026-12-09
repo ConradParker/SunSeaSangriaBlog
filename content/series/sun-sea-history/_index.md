@@ -3,7 +3,7 @@ title: "Sun Sea History "
 date: 2026-09-14T08:57:00.000+02:00
 draft: false
 image: stm8x.jpg
-weight: 0
+weight: ""
 ---
 **Sun Sea History**
 
