@@ -8,7 +8,7 @@ description: Honest local recommendations for the Costa Blanca North. Joanne
   Dénia, Jávea, Calpe and beyond — still the same terrace chat, just better
   organised.
 series: sun-sea-lifestyle
-image: /images/5ex8a.jpg
+image: /images/tablet-on-a-weathered-1.jpg
 comments: true
 socials: true
 popular: true
