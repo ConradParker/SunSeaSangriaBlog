@@ -3,7 +3,7 @@ title: Local Connections
 date: 2026-12-09T09:20:00.000+01:00
 draft: false
 image: tablet-on-a-weathered-1.jpg
-weight: 0
+weight: 2
 menu_weight: 20
 ---
 Local Connections
