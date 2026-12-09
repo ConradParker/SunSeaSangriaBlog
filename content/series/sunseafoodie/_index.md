@@ -3,7 +3,7 @@ title: Sun Sea Foodie
 date: 2026-03-04T12:21:00.000+01:00
 draft: false
 image: riu8b-1-.jpg
-weight: 2
+weight: ""
 menu_weight: ""
 nav_emoji: 🍝
 nav_desc: " Favourite Restaurants in the Costa Blanca"
