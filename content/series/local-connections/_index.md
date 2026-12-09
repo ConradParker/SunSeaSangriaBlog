@@ -3,7 +3,7 @@ title: Local Connections
 date: 2026-12-09T09:46:00.000+01:00
 draft: false
 image: cleaner-refined-version-2.jpg
-weight: 29
+weight: 30
 menu_weight: ""
 ---
 Local Connections
