@@ -1,9 +1,9 @@
 ---
-draft: false
 title: Sun Sea News
 date: 2026-02-05T08:57:00.000+01:00
+draft: false
 image: sun-sea-news-2-.jpg
-weight: 10
+weight: ""
 menu_weight: ""
 nav_emoji: 📰
 nav_desc: Weekly Costa Blanca updates
