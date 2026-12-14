@@ -27,6 +27,8 @@ Christmas has settled in. Dénia’s Nit de la Llum (the candle night) lit up th
 
 One worth knowing about today: Multisecma’s eleventh solidarity wine tasting is on this evening in Dénia. It’s at Melicatesen (Calle Colón 41) from 7 pm, featuring wines from Coster d’En Sala in Xàbia, and the money goes to Cerebrum, the local association supporting people with acquired brain injury and their families across the Marina Alta. Tickets are a 12-euro donation (or fila 0 if you just want to support it). Nice local cause, and the sort of thing that actually feels like the real coast rather than another tourist flyer.
 
+{{< image-caption src="/images/71gyayfcazl._sl1500_.jpg" >}}Paws & Mischief out now on Amazon {{< /image-caption >}}
+
 On the practical side, rental prices have jumped more than 9% in a year across Dénia, Xàbia and Calpe, with Calpe sitting at the top of that particular list. Not surprising to anyone hunting a place right now, but worth knowing if you’re renewing or looking. Hotel occupancy over the Constitution puente was good, Alicante city near 80% in some reports, Dénia around the high 60s, so the coast is still busy enough even outside peak summer.
 
 A bit of drama on the Peñón: a hiker had to be airlifted off the Ifach on Saturday after a fall that left her with back pain and dizziness. The firefighters got her down safely and she was transferred by ambulance. Just another reminder that even the well-trodden paths need a bit of care, especially when the light starts going.
