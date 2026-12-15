@@ -6,7 +6,7 @@ description: "Monday terrace round-up from Alicante to Dénia: 29N election
   facts, Med Emre ship update, Dénia ITV & housing news, Christmas security and
   today’s weather."
 series: sun-sea-news
-image: /images/2nhrr.jpg
+image: /images/mondays-roundup.png
 comments: true
 socials: true
 popular: true
