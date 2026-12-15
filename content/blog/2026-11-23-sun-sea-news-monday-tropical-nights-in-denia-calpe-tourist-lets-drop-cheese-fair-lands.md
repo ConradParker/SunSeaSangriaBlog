@@ -5,7 +5,7 @@ draft: false
 description: "Costa Blanca North Monday Round-Up: From Alicante up the coast to
   Dénia – elections heat, housing plans, a broken lift and some good local news"
 series: sun-sea-news
-image: /images/img_8828.jpeg
+image: /images/mondays-roundup.png
 comments: true
 socials: true
 popular: true
