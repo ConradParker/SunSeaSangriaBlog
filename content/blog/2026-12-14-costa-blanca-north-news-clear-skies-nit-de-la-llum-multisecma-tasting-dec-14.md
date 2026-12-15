@@ -8,7 +8,7 @@ description: "Monday terrace round-up from Alicante to Dénia with Joanne: crisp
   still running, Multisecma’s charity wine tasting tonight for Cerebrum, and
   local rental and practical updates."
 series: sun-sea-news
-image: /images/2nhrr.jpg
+image: /images/mondays-roundup.png
 comments: true
 socials: true
 popular: true
