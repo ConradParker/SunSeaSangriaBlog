@@ -7,7 +7,7 @@ description: Honest local recommendations for the Costa Blanca North. Joanne
   shares how Sun Sea Sangria is making it easier to find trusted services in
   Dénia, Jávea, Calpe and beyond — still the same terrace chat, just better
   organised.
-series: sun-sea-lifestyle
+series: local-connections
 image: /images/tablet-on-a-weathered-1.jpg
 comments: true
 socials: true
