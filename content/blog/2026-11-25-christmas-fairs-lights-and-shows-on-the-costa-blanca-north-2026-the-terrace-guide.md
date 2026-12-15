@@ -6,7 +6,7 @@ draft: false
 description: Your practical, jolly round-up of Christmas markets, lights,
   concerts and family shows from Dénia to Calpe and beyond, dates, places and
   prices where we know them.
-series: sun-sea-lifestyle
+series: sss-town-guide
 image: /images/image_6affaf72.jpg
 comments: true
 socials: true
