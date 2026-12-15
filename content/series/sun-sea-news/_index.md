@@ -1,18 +1,18 @@
 ---
-title: Sun Sea News
+title: Mondays Round Up
 date: 2026-02-05T08:57:00.000+01:00
 draft: false
-image: sun-sea-news-2-.jpg
+image: mondays-roundup.png
 weight: ""
 menu_weight: ""
 nav_emoji: 📰
 nav_desc: Weekly Costa Blanca updates
 nav_color: "#e67e22"
 ---
-**SunSeaNews** is your friendly, no-nonsense weekly peek into life on the **Costa Blanca North** – think Calpe, Javea, Moraira, Altea, Benidorm, Benissa and our lovely nearby spots.
+**Monday's Round Up**
 
-As a local in Calpe (with that unbeatable Peñón de Ifach backdrop!), I skip the big national headlines and zoom straight in on what actually affects expats, long-term residents, and holiday regulars: fresh Spanish news bites translated and explained in plain English – from the latest rental laws and property trends to healthcare changes, tax updates for pensioners, local council decisions, fiesta announcements, beach flags, transport perks, community spotlights, and any weather or travel curveballs.
+A roundup of all the news from the Costa Blanca North.
 
-Short, practical, and packed with that sunny Costa vibe to help you stay ahead, settle in easier, and make the most of this beautiful corner of Spain. ☀️🏖️
+What’s happening in the towns, any practical changes that affect daily life, weather that matters, and the occasional council or beach update. Not national headlines. Just the bits that are useful if you live here or visit regularly.
 
-{{< image-caption src="/images/your-paragraph-text.jpg" >}}SunSeaNews - SunSeaSangria{{< /image-caption >}}
+Every Monday Morning 9am
