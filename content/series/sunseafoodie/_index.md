@@ -11,7 +11,7 @@ nav_color: "#ff8000"
 ---
 Places on the Costa Blanca North I keep going back to.
 
-Cafés for a quiet morning, somewhere simple for lunch, and the restaurants that are worth booking. Not a full list. Just the ones that earn a second visit — decent food, a table that feels right, and no fuss.
+Cafés for a quiet morning, somewhere simple for lunch, and the restaurants that are worth booking. Not a full list. Just the ones that earn a second visit with decent food, a table that feels right, and no fuss.
 
 Some are better in the evening. Some are fine any day of the week. Most of them are better when you know whether to book or just turn up.
 
