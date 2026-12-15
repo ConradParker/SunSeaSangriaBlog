@@ -15,4 +15,4 @@ A roundup of all the news from the Costa Blanca North.
 
 What’s happening in the towns, any practical changes that affect daily life, weather that matters, and the occasional council or beach update. Not national headlines. Just the bits that are useful if you live here or visit regularly.
 
-Every Monday Morning 9am
+Every Monday Morning 9 am
