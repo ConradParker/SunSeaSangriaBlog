@@ -3,8 +3,8 @@ title: "24 Hours of Pure Benidorm Banter: Flash Hotel, Curry House Classics & a
   Freddie Mercury Knockout! ☀️🍛🎤"
 date: 2026-03-23T08:36:00.000+01:00
 draft: false
-series: sss-town-guide
-image: /images/untitled-design-15-.png
+series: sun-sea-lifestyle
+image: /images/whatsapp-image-2026-03-23-at-08.47.45-6-.jpeg
 comments: true
 socials: true
 ---
