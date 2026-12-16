@@ -1,9 +1,9 @@
 ---
-title: Costa Blanca Fiestas & Summer Prep | Sun Sea Weekly News | June 22, 2026
+title: "Mondays Roundup: Costa Blanca News June 22"
 date: 2026-06-22T09:36:00.000+02:00
 draft: false
 series: sun-sea-news
-image: /images/sun-sea-news-2-.jpg
+image: /images/mondays-roundup.png
 comments: false
 socials: true
 popular: true
