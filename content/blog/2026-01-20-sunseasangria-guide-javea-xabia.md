@@ -2,10 +2,14 @@
 title: Around the Coast  - Javea/Xabia
 date: 2026-12-16T10:23:00.000+01:00
 draft: false
-description: ""
+description: Explore Jávea 2026 on the Costa Blanca North. Local guide to El
+  Arenal beach, the fishing port and Old Town with practical tips for visitors
+  and expats.
 series: sss-town-guide
 image: /images/513196288_10160766852101642_5303614460102755212_n-1-.jpg
 comments: true
+socials: true
+popular: true
 ---
 Are you ready to explore Jávea (or Xàbia, as the locals call it)? This Costa Blanca stunner is a total thrill ride, think golden sands that beg for barefoot sprints, a buzzing port alive with fresh catches and sea breezes, and an old town that feels like a living history book wrapped in Mediterranean magic. Jávea delivers that perfect mix of laid-back vibes and pulse-pounding discovery. Whether you're chasing sunsets, seafood feasts, or secret corners of charm, this town's got the energy to keep you buzzing from dawn till way past dusk. Let's jump right in.
 
