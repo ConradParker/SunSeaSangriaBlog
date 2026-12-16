@@ -1,10 +1,12 @@
 ---
-title: Sun Sea Seekers - Calpe
+title: Around the Coast - Calpe
 date: 2026-01-20T14:20:00.000+01:00
 draft: false
 series: sss-town-guide
-image: /images/img_8127.jpeg
+image: /images/14692.jpg
 comments: true
+socials: true
+popular: true
 ---
 **Let's get ready to adventure in Calpe.**
 
