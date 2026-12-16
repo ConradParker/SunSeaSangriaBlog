@@ -6,6 +6,7 @@ series: sunseafoodie
 image: /images/whatsapp-image-2026-04-26-at-11.24.11-2-.jpeg
 comments: true
 socials: true
+popular: true
 ---
 **From early-bird breakfasts to those long, lazy Mediterranean brunches—and every delicious bite in between.**
 
