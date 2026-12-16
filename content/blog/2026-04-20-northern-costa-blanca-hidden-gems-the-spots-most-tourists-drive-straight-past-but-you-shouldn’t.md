@@ -3,8 +3,8 @@ title: "Northern Costa Blanca Hidden Gems: The Spots Most Tourists Drive
   Straight Past (But You Shouldn’t)"
 date: 2026-04-20T13:33:00.000+02:00
 draft: false
-series: sunseatrails
-image: /images/468338003_10160026246581642_4442873701072562742_n.jpg
+series: sss-town-guide
+image: /images/20261114_090157_original.jpeg
 comments: true
 socials: true
 ---
