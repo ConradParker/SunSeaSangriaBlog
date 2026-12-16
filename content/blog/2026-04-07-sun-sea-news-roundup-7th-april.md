@@ -1,5 +1,5 @@
 ---
-title: Sun Sea News Roundup 7th April
+title: "Mondays Roundup: Costa Blanca News 7th April"
 date: 2026-04-07T12:20:00.000+02:00
 draft: false
 series: sun-sea-news
