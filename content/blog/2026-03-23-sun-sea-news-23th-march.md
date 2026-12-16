@@ -1,9 +1,9 @@
 ---
-title: "Sun Sea News 23th March "
+title: "Mondays Roundup: Costa Blanca News 23th March "
 date: 2026-03-23T09:17:00.000+01:00
 draft: false
 series: sun-sea-news
-image: /images/your-paragraph-text.jpg
+image: /images/mondays-roundup.png
 comments: true
 socials: true
 ---
