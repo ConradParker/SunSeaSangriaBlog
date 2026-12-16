@@ -1,5 +1,5 @@
 ---
-title: "Sun Sea News 9th March "
+title: "Mondays Roundup: Costa Blanca News 9th March "
 date: 2026-03-09T10:26:00.000+01:00
 draft: false
 series: sun-sea-news
