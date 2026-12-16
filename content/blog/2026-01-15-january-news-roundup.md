@@ -1,9 +1,10 @@
 ---
-title: Sun Sea News -15th January Roundup
+title: Mondays Roundup -15th January Costa Blanca News
 date: 2026-01-15T11:54:00.000+01:00
 draft: false
+description: "Costa Blanca North Highlights: Quiet Post-Holiday Energy"
 series: sun-sea-news
-image: /images/your-paragraph-text.jpg
+image: /images/mondays-roundup.png
 comments: true
 socials: true
 ---
