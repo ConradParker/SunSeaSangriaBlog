@@ -3,7 +3,7 @@ title: "A Perfect Day Out in Dénia: Mountains, Marina Magic & Mouthwatering
   Moments ☀️🍹🏖️"
 date: 2026-04-05T14:00:00.000+02:00
 draft: false
-series: sun-sea-lifestyle
+series: sss-town-guide
 image: /images/img_8571.jpeg
 comments: true
 socials: true
