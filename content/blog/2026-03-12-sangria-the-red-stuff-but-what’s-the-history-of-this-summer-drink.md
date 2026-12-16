@@ -4,7 +4,7 @@ title: "Pitcher Perfect: How Sangria Went from Ancient Survival Hack to Costa
 date: 2026-03-12T06:58:00.000+01:00
 draft: false
 series: sunseafoodie
-image: /images/sunseasangria.png
+image: /images/5ex8a.jpg
 comments: true
 socials: true
 ---
@@ -18,7 +18,7 @@ Fast-forward through history’s plot twists. The Middle Ages brought regional s
 
 Then came the Moors in 711 AD. Wine production? Crickets. Alcohol took a long siesta while the peninsula went dry(ish). But once the Reconquista wrapped up in 1492 and wine flowed freely again, Spaniards got creative. Local oranges, lemons, apples, pears, maybe a cheeky splash of brandy — suddenly, the punch was back, brighter and bolder than ever.
 
-{{< image-caption src="/images/sunseasangria.png" >}}Thankyou Romans, cheers{{< /image-caption >}}
+{{< image-caption src="/images/6rwvr.jpg" >}}Thankyou Romans, cheers{{< /image-caption >}}
 
 The name “sangria” finally stuck around the **18th century**. Straight from *sangre* (blood in Spanish), because that deep, velvety red hue from the wine looked like… well, you get it. No dramatic bull-ring lore or vampire myths — just “this stuff is blood-red and delicious.” By the 19th century, it was the go-to for family gatherings, village fiestas, and anyone who wanted to stretch a bottle further while looking effortlessly cool.
 
