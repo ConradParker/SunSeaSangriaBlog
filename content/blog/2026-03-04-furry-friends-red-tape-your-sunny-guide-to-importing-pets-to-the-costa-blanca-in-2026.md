@@ -2,7 +2,7 @@
 title: "(UPDATED APRIL 26) Sun, Sea, and Sangria: The 2026 Pet Travel Guide"
 date: 2026-04-24T08:42:00.000+02:00
 draft: false
-series: red-tape-tears
+series: sun-sea-lifestyle
 image: /images/sun-sea-and-sangria-the-2026-pet-travel-guide.png
 comments: true
 socials: true
