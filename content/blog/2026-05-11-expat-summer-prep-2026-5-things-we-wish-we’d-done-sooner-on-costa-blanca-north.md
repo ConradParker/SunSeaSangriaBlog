@@ -4,7 +4,7 @@ title: "Expat Summer Prep 2026: 5 Things We Wish We’d Done Sooner on Costa
 date: 2026-05-11T09:57:00.000+02:00
 draft: false
 series: sun-sea-lifestyle
-image: /images/w1olh.jpg
+image: /images/cxp9q.jpg
 comments: false
 socials: false
 ---
