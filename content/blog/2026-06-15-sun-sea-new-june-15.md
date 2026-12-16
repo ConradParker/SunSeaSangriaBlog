@@ -1,13 +1,13 @@
 ---
-title: Beaches & tourism, Costa Blanca North News (Sun Sea News - 15th June)
+title: "Mondays Roundup: Costa Blanca North News 15 June"
 date: 2026-06-15T08:00:00.000+02:00
 draft: false
 description: Local Marina Alta news — teachers temporarily suspend strike,
   Benissa Town Hall renovation, Calpe business aid & fire prevention, open water
   circuit, Moros y Cristianos, and more from Denia to Calpe.
 series: sun-sea-news
-image: /images/sun-sea-news-2-.jpg
-comments: false
+image: /images/mondays-roundup.png
+comments: true
 socials: true
 popular: true
 ---
