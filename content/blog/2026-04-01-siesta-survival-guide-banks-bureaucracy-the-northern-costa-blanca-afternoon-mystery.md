@@ -3,7 +3,7 @@ title: "Siesta Survival Guide: Banks, Bureaucracy & the Northern Costa Blanca
   Afternoon Mystery"
 date: 2026-04-01T10:51:00.000+02:00
 draft: false
-series: sun-sea-lifestyle
+series: red-tape-tears
 image: /images/img_8558.jpeg
 comments: true
 socials: true
