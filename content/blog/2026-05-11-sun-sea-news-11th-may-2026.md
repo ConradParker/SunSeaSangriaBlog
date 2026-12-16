@@ -1,9 +1,9 @@
 ---
-title: Sun Sea News 11th May 2026
+title: "Mondays Roundup: Costa Blanca News 11th May "
 date: 2026-05-11T08:42:00.000+02:00
 draft: false
 series: sun-sea-news
-image: /images/2nhrr.jpg
+image: /images/mondays-roundup.png
 comments: true
 socials: true
 ---
