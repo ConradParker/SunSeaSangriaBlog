@@ -1,9 +1,9 @@
 ---
-title: "Sun Sea News 18th May "
+title: "Mondays Roundup: Costa Blanca News 18th May "
 date: 2026-05-18T11:20:00.000+02:00
 draft: false
 series: sun-sea-news
-image: /images/www.reallygreatsite.com-123-456-7890.png
+image: /images/mondays-roundup.png
 comments: true
 socials: true
 ---
