@@ -1,9 +1,9 @@
 ---
-title: "Sun Sea News 27 April "
+title: "Mondays Roundup: Costa Blanca News 27 April "
 date: 2026-04-27T10:16:00.000+02:00
 draft: false
 series: sun-sea-news
-image: /images/your-paragraph-text.jpg
+image: /images/mondays-roundup.png
 comments: true
 socials: true
 ---
