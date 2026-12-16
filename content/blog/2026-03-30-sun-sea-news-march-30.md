@@ -3,7 +3,7 @@ title: "Mondays Roundup: Costa Blanca News March 30 "
 date: 2026-03-30T11:25:00.000+02:00
 draft: false
 series: sun-sea-news
-image: /images/your-paragraph-text.jpg
+image: /images/mondays-roundup.png
 comments: true
 socials: true
 ---
