@@ -1,9 +1,9 @@
 ---
-title: Sun Sea News - Weekly 17th February Roundup
+title: Mondays Roundup  - Costa Blanca News 27th February
 date: 2026-02-17T09:33:00.000+01:00
 draft: false
 series: sun-sea-news
-image: /images/your-paragraph-text.jpg
+image: /images/mondays-roundup.png
 ---
 This week (mid-February 2026), along the Costa Blanca from Denia down to Alicante, things are buzzing with carnival vibes, unseasonably warm weather, and a few local headlines keeping everyone chatting.
 
