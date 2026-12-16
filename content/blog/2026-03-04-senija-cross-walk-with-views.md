@@ -1,5 +1,5 @@
 ---
-title: Senija Cross Walk with Views
+title: "Senija Cross: Hikes & Trails"
 date: 2026-03-04T17:07:00.000+01:00
 draft: false
 series: sunseatrails
