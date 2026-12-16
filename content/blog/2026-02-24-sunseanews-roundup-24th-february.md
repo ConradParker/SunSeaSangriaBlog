@@ -4,6 +4,8 @@ date: 2026-02-24T20:08:00.000+01:00
 draft: false
 series: sun-sea-news
 image: /images/your-paragraph-text.jpg
+comments: true
+socials: true
 ---
 **Costa Blanca Weekly Roundup: February 17–24, 2026**
 
