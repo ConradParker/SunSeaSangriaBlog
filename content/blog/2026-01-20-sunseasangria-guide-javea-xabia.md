@@ -13,40 +13,56 @@ popular: true
 ---
 Hola, Terrace Crew!
 
-***Jávea (or Xàbia*, if you’re talking to someone who’s lived here a while)** is one of those towns that looks straightforward on a map and then turns out to have three completely different personalities. In 2026 it’s still the place a lot of people end up staying longer than they planned. Trust me, after 20 years on this stretch of coast, I still find myself driving over for the old town on a quiet weekday.
+Jávea (locals call it Xàbia) still has three very different sides in 2026. You can do the beach, the boats and the old streets in one day if you want, or you can pick one and stay put. Trust me, after 20 years here, I still change my mind depending on the weather and how many people are about.
 
-{{< image-caption src="/images/whatsapp-image-2026-12-13-at-13.03.11.jpeg" >}}Javea Port {{< /image-caption >}}
+{{< image-caption src="/images/2810.jpg" >}}Javea Shipwreck (still there december 26){{< /image-caption >}}
+
+
 
 **El Arenal**
 
-This is the main beach stretch. Wide, golden, and easy. The water stays shallow for a good distance, which is why families like it. The promenade has plenty of places to eat and drink, so you can park yourself for the afternoon without moving far. In high summer it gets busy, and the parking fills up. Outside the peak weeks it’s much calmer, and you can usually find a table without booking. Our top tip is to go mid-morning if you want space on the sand, then shift to a terrace for lunch once the sun gets strong.
+This is the main beach stretch. Wide sand, shallow water, and a promenade full of places to eat and drink. It works well for families and anyone who wants everything in one place. In July and August the parking fills up fast. Outside those weeks, you can usually find a spot and a table without too much fuss.
 
-{{< image-caption src="/images/sun-sea-sangria-javea-1-.png" >}}Parador Hotel Javea{{< /image-caption >}}
+Our top tip is to go mid-morning if you want sand space, then move to a terrace once it heats up.
+
+Check the latest beach conditions and parking info on the [official Xàbia tourism site](https://www.xabia.org/turismo).
+
+{{< image-caption src="/images/sun-sea-sangria-javea-1-.png" >}}Javea Arenal (Parador Hotel){{< /image-caption >}}
 
 **The Port**
 
-The port still feels like a working harbour. Boats come and go, and you get the smell of the catch on the right day. There are good places to eat along the front if you want seafood that hasn’t travelled far. It can be lively in the evening without feeling like a party strip. If you’re only popping in for a couple of hours, this is the easiest spot to combine a walk, a drink and something to eat. Parking is tighter here than at Arenal, so earlier or later works better.
+The port still feels like a working harbour. Boats come and go, and you get the smell of the catch on the right day. There are good places along the front for seafood that hasn’t travelled far. It gets lively in the evening without turning into a party strip. Parking is tighter here than at Arenal, so earlier or later is easier.
 
-{{< image-caption src="/images/513196288_10160766852101642_5303614460102755212_n.jpg" >}}Javea from Hotel Attico in the Port{{< /image-caption >}}
+If you’re only popping in for a couple of hours, this is the simplest place to combine a walk, a drink and something to eat.
+
+You can see the current layout and opening times on the [Xàbia port page](https://www.xabia.org/turismo).
+
+{{< image-caption src="/images/whatsapp-image-2026-05-04-at-10.11.11.jpeg" >}}Walking to the Port from the Arenal with the Montgo in front of you{{< /image-caption >}}
 
 **The Old Town**
 
-This is the bit that makes people slow down. Narrow streets, white houses, and the big fortress-church of San Bartolomé sitting in the middle of it. You can wander for an hour without a plan and still find a quiet square or a place for a coffee. It feels more local than the beach or the port, especially outside July and August. Climb up near the church if you want the view over the rooftops toward the sea. It’s one of the better places in Jávea for a long lunch when you don’t fancy the beach heat.
+This is the bit that makes people slow down. Narrow streets, white houses and the big fortress-church of San Bartolomé in the middle. You can wander for an hour without a plan and still find a quiet square. It feels more local than the beach or the port, especially outside high summer. Climb near the church if you want the view over the rooftops toward the sea.
+
+It’s one of the better places in Jávea for a long lunch when you don’t fancy the beach heat.
+
+Map and opening details for the church and old town are on the [official Xàbia site](https://www.xabia.org/turismo).
 
 **Which bit suits you**
 
-Most people who stay a week or more end up using all three. The town is small enough that you can move between them without much fuss. The Arenal is great for kids on a summer or sunny day, and you can walk from the Arenal to the Port on the front.
+* First time and want easy beach access: El Arenal. Fancy a meal with boats in the background: the Port. Prefer wandering and a slower pace: the Old Town.
 
-Where do you usually head first when you come to Jávea? Drop a comment and tell us.
+{{< image-caption src="/images/whatsapp-image-2026-12-07-at-06.48.04-3-.jpeg" >}}Javea Port at night{{< /image-caption >}}
+
+Most people who stay a week or more end up using all three. The town is small enough that you can move between them without much fuss.
+
+Tell us in the comments: which of the three do you usually head to first in Jávea? And if you’ve got a terrace or restaurant you actually recommend in any of them, drop the name. We’re building a short list of places that pass the “would I mention this to a friend” test.
 
 Pull up a chair with the Terrace Crew! 🍹
-
-Joanne xx
 
 Subscribe: Sign up for our weekly newsletter to get the latest news and insider tips delivered straight to your inbox every Friday.
 
 Download: Grab your Free Northern Costa Blanca Expat Guide now!
 
-Shop: Keep an eye out—our official Sun Sea Sangria shop is coming very soon!
+Shop: Keep an eye out—our official Sun Sea Sangria shop is now open!
 
-Enjoyed this? Get more real-life Costa Blanca North every Friday. → Join the free newsletter here
+Enjoyed this? Get more real life from the Costa Blanca North every Friday. → Join the free newsletter here
