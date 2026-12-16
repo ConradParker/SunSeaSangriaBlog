@@ -1,5 +1,5 @@
 ---
-title: Sun Sea News - January 23rd Roundup
+title: "Mondays Roundup - Costa Blanca News January 23rd "
 date: 2026-01-23T11:00:00.000+01:00
 draft: false
 series: sun-sea-news
