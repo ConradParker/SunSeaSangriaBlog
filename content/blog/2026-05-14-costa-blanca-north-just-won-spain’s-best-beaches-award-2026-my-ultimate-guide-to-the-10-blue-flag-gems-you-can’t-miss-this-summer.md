@@ -2,7 +2,7 @@
 title: "Costa Blanca North Just Won Spain’s Best Beaches Award 2026 "
 date: 2026-05-14T14:35:00.000+02:00
 draft: false
-series: sss-town-guide
+series: sun-sea-lifestyle
 image: /images/itc34.jpg
 comments: true
 socials: true
