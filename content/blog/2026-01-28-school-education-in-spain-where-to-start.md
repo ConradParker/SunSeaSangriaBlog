@@ -2,8 +2,10 @@
 title: School Education in Spain - Where to Start
 date: 2026-01-28T16:01:00.000+01:00
 draft: false
-series: red-tape-tears
+series: sun-sea-lifestyle
 image: /images/img_8443.jpeg
+comments: true
+socials: true
 ---
 **Choosing the Spanish Education System**
 
