@@ -1,8 +1,10 @@
 ---
-title: Jávea’s free family Christmas market runs 18–20 December 2026 at Riurau
-  d’Arnauda. Local crafts, music and workshops for a low-key Marina Alta weekend
+title: "The Calm Before the Christmas Rush: Jávea’s Riurau de Nadal"
 date: 2026-12-16T09:36:00.000+01:00
 draft: false
+description: Skip the holiday crowds at Jávea’s free Riurau de Nadal market
+  (18–20 Dec 2026). Enjoy local artisans, music, and festive workshops in Parc
+  Montaner.
 series: sun-sea-lifestyle
 image: /images/christmas-.png
 comments: true
