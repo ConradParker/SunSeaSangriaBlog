@@ -3,7 +3,7 @@ title: "🌞 Semana Santa in Vélez-Málaga: Pointy Hats, Heavy Thrones & Real
   Spanish Pride (Seen Through Clyde’s Eyes) 🍷"
 date: 2026-04-08T11:58:00.000+02:00
 draft: false
-series: sun-sea-lifestyle
+series: sss-town-guide
 image: /images/whatsapp-image-2026-04-07-at-17.04.14.jpeg
 comments: true
 socials: true
