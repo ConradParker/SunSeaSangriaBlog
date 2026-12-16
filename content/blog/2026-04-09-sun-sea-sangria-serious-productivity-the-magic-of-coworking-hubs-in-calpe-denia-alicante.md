@@ -3,7 +3,7 @@ title: "Sun, Sea, Sangria & Serious Productivity: The Magic of Coworking Hubs in
   Calpe, Denia & Alicante"
 date: 2026-04-09T09:27:00.000+02:00
 draft: false
-series: sun-sea-lifestyle
+series: local-connections
 image: /images/sunseasangria-2-.png
 comments: true
 socials: true
