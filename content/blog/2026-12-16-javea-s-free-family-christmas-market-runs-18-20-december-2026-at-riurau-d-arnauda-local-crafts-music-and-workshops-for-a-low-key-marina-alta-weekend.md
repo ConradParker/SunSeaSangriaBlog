@@ -6,7 +6,7 @@ description: Skip the holiday crowds at Jávea’s free Riurau de Nadal market
   (18–20 Dec 2026). Enjoy local artisans, music, and festive workshops in Parc
   Montaner.
 series: sun-sea-lifestyle
-image: /images/christmas-.png
+image: /images/image_318113d7.jpg
 comments: true
 socials: true
 popular: true
