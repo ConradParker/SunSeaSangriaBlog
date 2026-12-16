@@ -3,7 +3,7 @@ title: How Alicante Airport Expansion Will Change Tourism in Calpe, Denia &
   Jávea (2026–2030)
 date: 2026-04-30T10:28:00.000+02:00
 draft: false
-series: sun-sea-lifestyle
+series: local-connections
 image: /images/alicante-airport-expansion.png
 comments: true
 socials: true
