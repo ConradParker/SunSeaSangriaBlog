@@ -40,3 +40,18 @@ Hit reply if you saw the waves, or if you know anyone affected by the fire, or h
 Joanne xx
 
 Sun Sea Sangria
+
+
+
+**New to the Terrace?**
+
+I’m Joanne, writing real-life notes from the Costa Blanca North (Alicante to Dénia) — local news, practical bits, and the odd sangria. *No brochure.*
+
+* 📩 **Never miss a post:** \[Subscribe free to the Terrace Crew]
+* 🌴 **Moving or visiting?** Download my \[Free Expat & Winter Guides]
+* 🐾 **Dog lover?** Read Chapter 1 of Snoopy's book, [*Paws & Mischief*], for free (or grab it on \[Amazon UK] / \[Amazon.com])
+* 💬 **Support the blog:** Like or leave a comment below so more locals can find us!
+
+See you next time — the terrace is open if you need it.
+
+Joanne xx
