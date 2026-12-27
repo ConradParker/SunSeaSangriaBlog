@@ -9,15 +9,20 @@ description: I hope you all had a lovely Christmas. Now we’re in that fuddled
   links for the Cabalgatas in Dénia, Jávea, Calpe, Moraira, Altea and the rest
   of the Costa Blanca North.
 series: sun-sea-lifestyle
+image: /images/img_8942.png
 comments: true
 socials: true
 popular: true
 ---
+Hola Terrace Crew,
+
 I hope you all had a lovely Christmas Day; now we are in the in-between bit, where we don’t know what day it is and it’s all a bit fuddled.
 
 You know the one. The tree is still up (or half-down), the fridge is a graveyard of leftover turkey and half-eaten turrón, and you’re not entirely sure whether it’s Tuesday or a public holiday. The shops are open-ish, the streets are quiet, and nobody can quite remember what day of the week it is. Welcome to the stretch between Christmas and King's Day.
 
 Around here on the Costa Blanca North, this in-between week is when the real Spanish Christmas countdown quietly begins. Because for many of the families we’ve lived alongside for the last twenty years, the big day isn’t the 25th. It’s the 6th of January,  Día de Reyes, Three Kings Day, or Epiphany if you prefer the church name.
+
+{{< image-caption src="/images/whatsapp-image-2026-12-07-at-06.48.04-6-.jpeg" >}}Three Kings Moraira{{< /image-caption >}}
 
 ***Where it all comes from***
 
@@ -26,6 +31,8 @@ The story is the one from the Gospel of Matthew. Wise men (Magi) from the East s
 The Bible doesn’t actually say there were three of them, or that they were kings, or give them names. Those details arrived later through tradition. Over the centuries they became Melchior, Gaspar (or Caspar) and Balthazar, traditionally associated with different parts of the ancient world. By the Middle Ages the idea of three kings had stuck, and the day settled on 6 January as the end of the twelve days of Christmas.
 
 In Spain (and across Latin America) this is the day the gifts traditionally arrive. Father Christmas may have muscled in over the years, especially in more international households, but for a lot of local kids the night of the 5th is still the one that matters. They write their letters to the Reyes Magos, leave their shoes out (often with water or hay for the camels), and wake up on the 6th to find presents.
+
+{{< image-caption src="/images/img_8942.png" >}}{{< /image-caption >}}
 
 ***How it looks on this stretch of coast***
 
