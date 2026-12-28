@@ -1,5 +1,5 @@
 ---
-title: Warm Christmas, lottery luck and the airport on full throttle
+title: Warm Christmas, local lottery luck and the airport on full throttle
 date: 2026-12-28T09:22:00.000+01:00
 draft: false
 description: A Monday look at the last week from Alicante up to Dénia — sun,
